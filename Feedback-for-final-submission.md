@@ -17,3 +17,4 @@
 - [ ]  製品概要をデフォルトの[README.mdのフォーマット](https://github.com/jphacks/TH_1605/blob/master/README.md)に従った項目に書き換え、更新をしてください:muscle:
 - [ ] デモ動画を追加してみましょう！:muscle:
 - [ ]  プレゼンで利用したキーノートは、Devpost上の画像スライドとして保存しましょう。:muscle:
+- [ ] サーバを立てて作品を動かす（Webの部分）は可能でしょうか。アプリはデモ、サーバはHerokuや今回NTTコミュさんが提供してくれているCloudN等を活用してデプロイし、製品リンクをDevpost(Try it outの部分）に更新できるとより企業様にもイメージが湧きやすいかと思います。:muscle:
